@@ -1,0 +1,25 @@
+*{/* Configuração Global do site*/
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex; /* Ativa tela flexível */
+    justify-content: column; /* Flexibilidade em colunas */
+    align-items:center; /* Centraliza horizontalmente */
+}
+
+header{
+    background: limegreen; /* Cor de fundo*/
+    width: 1210px; /* Largura */
+    height: 60px; /* Altura */
+    border-radius: 50px; /* Arredondamento de borda */
+    display: flex; /* Ativação de flexibilidade de tela*/
+    justify-content: space-between; /* Distribui elementos */
+    padding-left: 30px; /* Esquerda */
+    padding-right: 30px; /* Direita */
+    padding-top: 10px; /* Topo */
+    padding-bottom: 10px; /* Baixo */
+    align-items:center; /* Alinha ao centro vertical */
+}
